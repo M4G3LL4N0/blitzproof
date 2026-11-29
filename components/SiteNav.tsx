@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/dashboard", label: "Engine" },
-  { href: "/i/1", label: "Funnel demo" },
+  { href: "/#proof-ladder", label: "Proof ladder" },
+  { href: "/#proof-check", label: "Try the score" },
 ];
 
 export default function SiteNav() {
@@ -36,19 +36,19 @@ export default function SiteNav() {
             </Link>
           ))}
           <Link
-            href="/dashboard"
+            href="/#proof-check"
             className="rounded-full bg-[linear-gradient(90deg,#ff9a4d,#ff6f91,#9b7bff)] px-4 py-2 text-sm font-semibold text-white"
           >
-            Open Engine
+            Run proof check
           </Link>
         </nav>
         <div className="flex items-center gap-2 md:hidden">
           <Link
-            href="/dashboard"
+            href="/#proof-check"
             className="rounded-full bg-[linear-gradient(90deg,#ff9a4d,#ff6f91,#9b7bff)] px-3 py-1.5 text-xs font-semibold text-white"
             onClick={() => setOpen(false)}
           >
-            Engine
+            Score a bet
           </Link>
           <button
             type="button"
